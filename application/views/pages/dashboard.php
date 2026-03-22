@@ -1,4 +1,4 @@
-<div style="background-imange" ></div>
+<div style="background-image"></div>
 <div class="container-fluid">
 	<div class="row" >
 	
@@ -12,7 +12,7 @@
 							<div class = "caption-container"><a href="researches/by_abstract/">Abstracts</a><br></div>
 							<div class = "caption-container"><a href="researches/by_results_and_discussions/">Results and Discussions</a><br></div>
 							<div class = "caption-container"><a href="researches/by_recommendation/">Recommendations</a><br></div>
-							<div class = "caption-container"><a href="researches/by_aprroved_budget/">Approved Budget</a><br></div>
+							<div class = "caption-container"><a href="researches/by_approved_budget/">Approved Budget</a><br></div>
 							<div class = "caption-container"><a href="researches/by_status/">Status</a><br></div>
 						</div><br><br>
 				</center>
@@ -48,7 +48,7 @@
 					<h3>ABOUT US</h3><hr>
 						<address>Republic of the Philippines<br>
 						<strong>Department of Agriculture - RFO XII<br>
-						<h4>CENTRAL MINDANAO INTEGRATRED AGRICULTURAL
+						<h4>CENTRAL MINDANAO INTEGRATED AGRICULTURAL
 						RESEARCH CENTER</h4></strong>
 						Amas, Kidapawan City<br>
 						<abbr title="Phone">Tel/Fax No:</abbr> (064) 278-7036

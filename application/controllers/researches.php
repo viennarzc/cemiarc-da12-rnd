@@ -39,7 +39,7 @@ class Researches extends CI_Controller
 			if ($this->input->post() != NULL) {
 			
 				$data = array(
-								'research_title' => ucwords($this->cleaned_input($this->input->post('title'))),
+								'research_title' => ucwords($this->clean_input($this->input->post('title'))),
 								'date' => date('Y-m-d', strtotime(str_replace('-', '/', $this->input->post('date_published')))),
 								'location_address' => ucwords($this->clean_input($this->input->post('address'))),
 								'location_city' => ucwords($this->clean_input($this->input->post('selected_city_municipality'))),
@@ -90,7 +90,7 @@ class Researches extends CI_Controller
 		if ($this->input->post() != NULL) {
 		
 			$data = array(
-							'research_title' => ucwords($this->cleaned_input($this->input->post('title'))),
+							'research_title' => ucwords($this->clean_input($this->input->post('title'))),
 							'date' => date('Y-m-d', strtotime(str_replace('-', '/', $this->input->post('date_published')))),
 							'location_address' => ucwords($this->clean_input($this->input->post('address'))),
 							'location_city' => ucwords($this->clean_input($this->input->post('selected_city_municipality'))),
@@ -298,7 +298,7 @@ class Researches extends CI_Controller
 		$this->load->view('include/content', $data);
 	}
 
-	public function by_aprroved_budget()
+	public function by_approved_budget()
 	{
 		$this->load->view('include/header');
 		$this->load->view('include/menubar');
